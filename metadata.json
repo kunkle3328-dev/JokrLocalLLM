@@ -1,0 +1,7 @@
+{
+  "name": "LocalLLM Chat",
+  "description": "A privacy-focused local LLM chat interface running entirely in your browser using WebGPU and WASM.",
+  "requestFramePermissions": [
+    "storage-access"
+  ]
+}
